@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Content Factory</title>
+<style>
+  body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem;
+         font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+         line-height: 1.7; color: #1c1c1c; }
+  h1 { font-size: 1.6rem; margin-bottom: .25rem; }
+  h2 { font-size: 1.1rem; margin-top: 2.25rem; }
+  .sub { color: #666; margin-top: 0; }
+  code { background: #f2f2f2; padding: .1rem .3rem; border-radius: 3px; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e3e3e3;
+           color: #666; font-size: .9rem; }
+  a { color: #1a5fb4; }
+</style>
+</head>
+<body>
+
+<h1>AI Content Factory</h1>
+<p class="sub">A personal command-line tool for producing and publishing video to its own YouTube channel.</p>
+
+<h2>What it is</h2>
+<p>
+AI Content Factory is a set of PowerShell scripts run by a single person on their own
+computer. It turns a written script into a finished video: it generates narration with a
+text-to-speech service, assembles stock footage, renders the video with FFmpeg, produces a
+subtitle file, and uploads the result to the operator's own YouTube channel.
+</p>
+<p>
+It is not a hosted service. There is no website to sign up for, no server, and no users
+other than the person who installed it.
+</p>
+
+<h2>How it uses Google services</h2>
+<p>
+The upload step uses the YouTube Data API v3. Signing in with Google grants the tool
+permission to upload videos and captions to the channel belonging to the account that
+signed in. It is used for nothing else.
+</p>
+<p>Scopes requested:</p>
+<ul>
+  <li><code>youtube.upload</code> &mdash; to upload the video file</li>
+  <li><code>youtube.force-ssl</code> &mdash; to attach the subtitle track to that video</li>
+</ul>
+
+<h2>Privacy</h2>
+<p>See the <a href="privacy.html">privacy policy</a>.</p>
+
+<h2>เกี่ยวกับโปรเจกต์ (ภาษาไทย)</h2>
+<p>
+AI Content Factory เป็นชุดสคริปต์ที่รันบนเครื่องของผู้ใช้เอง ทำหน้าที่แปลงบทที่เขียนไว้ให้กลายเป็นวิดีโอ
+ตั้งแต่สร้างเสียงบรรยาย ประกอบฟุตเทจ เรนเดอร์ด้วย FFmpeg สร้างไฟล์คำบรรยาย
+ไปจนถึงอัปโหลดขึ้นช่อง YouTube ของผู้ใช้เอง
+</p>
+<p>
+ไม่ใช่บริการออนไลน์ ไม่มีเซิร์ฟเวอร์ ไม่มีการสมัครสมาชิก และไม่มีผู้ใช้คนอื่นนอกจากเจ้าของเครื่อง
+</p>
+
+<footer>
+  Contact: <a href="mailto:mewnet03@gmail.com">mewnet03@gmail.com</a>
+</footer>
+
+</body>
+</html>
